@@ -109,6 +109,12 @@ Telemetry is printed in [Teleplot](https://marketplace.visualstudio.com/items?it
 
 ### Wiring
 
+<p align="center">
+  <img src="docs/media/actuator-wiring-v1.png" alt="Breadboard wiring diagram: ESP32, SimpleFOC Mini, AS5600 encoder, gimbal motor and 12 V supply" width="760">
+</p>
+
+Drawn in [Cirkit Designer](https://www.cirkitdesigner.com); editable source: [`docs/wiring/actuator-wiring-v1.ckt`](docs/wiring/actuator-wiring-v1.ckt). The ESP32 straddles two half-size breadboards so both pin rows stay reachable; 12 V and the motor phases go straight to the driver, never through the breadboard.
+
 | SimpleFOC Mini | ESP32 | | AS5600 | ESP32 |
 |---|---|---|---|---|
 | IN1 | GPIO 25 | | VCC | **3.3 V** |
@@ -133,7 +139,8 @@ actuator-fw/
 │   ├── open_loop/        # stage 1: spin the motor without feedback
 │   ├── encoder_test/     # stage 2: read the AS5600
 │   └── closed_loop/      # stage 3: position control
-└── docs/media/           # renders and animations
+├── docs/media/           # renders, animations, wiring diagram
+└── docs/wiring/          # editable wiring diagram (Cirkit Designer)
 ```
 
 CAD lives in Onshape: **[QDD Robot Joint Actuator v1](https://cad.onshape.com/documents/fc4e23f53f5c7eb01f729ced/w/ae8992abcc9a3679e16595ab/e/34bece03c6b4c479c8ff6cbf)** (actuator parts, assembly, bench parts and fit coupons).
