@@ -4,6 +4,8 @@
 
 This is phase 1 of a longer build toward a **3-DOF robot arm with a gripper**. I'm documenting it as I go: what's designed, what's tested, and what's still open.
 
+**📐 [View the full CAD in Onshape](https://cad.onshape.com/documents/fc4e23f53f5c7eb01f729ced/w/ae8992abcc9a3679e16595ab/e/34bece03c6b4c479c8ff6cbf)** (opens in your browser, no account needed)
+
 <p align="center">
   <img src="docs/media/explode.gif" alt="Exploded view of the actuator in Onshape" width="560">
 </p>
@@ -134,7 +136,7 @@ actuator-fw/
 └── docs/media/           # renders and animations
 ```
 
-CAD lives in Onshape.
+CAD lives in Onshape: **[QDD Robot Joint Actuator v1](https://cad.onshape.com/documents/fc4e23f53f5c7eb01f729ced/w/ae8992abcc9a3679e16595ab/e/34bece03c6b4c479c8ff6cbf)** (actuator parts, assembly, bench parts and fit coupons).
 
 ---
 
