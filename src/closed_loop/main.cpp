@@ -4,7 +4,7 @@
 
 const float GEAR_RATIO = 8.0;
 
-BLDCMotor motor = BLDCMotor(11);                          // GM5208-24: 11 pole pairs
+BLDCMotor motor = BLDCMotor(7);                          // GM5208-24: 11 pole pairs
 BLDCDriver3PWM driver = BLDCDriver3PWM(25, 26, 27, 14);   // SimpleFOC Mini
 MagneticSensorI2C sensor = MagneticSensorI2C(AS5600_I2C); // SDA 21, SCL 22
 
@@ -14,6 +14,8 @@ void onOutput(char* cmd) {                                 // O90 = move output 
   float deg;
   command.scalar(&deg, cmd);
   motor.target = deg * PI / 180.0 * GEAR_RATIO;
+  Serial.print("Moving to "); Serial.println(deg);   // ← add this
+
 }
 
 void setup() {
@@ -39,7 +41,7 @@ void setup() {
   motor.P_angle.P = 20;
 
   motor.voltage_limit = 4;          // caps torque and current while testing
-  motor.velocity_limit = 20;        // rad/s at the motor = 2.5 rad/s at the output
+  motor.velocity_limit = 4;        // rad/s at the motor = 2.5 rad/s at the output
   motor.voltage_sensor_align = 3;   // voltage used during startup alignment
 
   motor.init();

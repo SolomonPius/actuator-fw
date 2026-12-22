@@ -3,7 +3,7 @@
 #include <SimpleFOC.h>
 
 // GM5208-24: 24N22P -> 11 pole pairs
-BLDCMotor motor = BLDCMotor(11);
+BLDCMotor motor = BLDCMotor(7);
 // SimpleFOC Mini: IN1, IN2, IN3, EN
 BLDCDriver3PWM driver = BLDCDriver3PWM(25, 26, 27, 14);
 
